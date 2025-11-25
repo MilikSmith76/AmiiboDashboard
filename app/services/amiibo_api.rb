@@ -7,47 +7,47 @@ class AmiiboApi
   end
 
   def get_all_amiibos
-    data = fetchResponse("#{@routes.fetch("amiibo")}")
+    data = fetchResponse("#{@routes[:amiibo]}")
     data
   end
 
   def get_amiibos_search(filter)
-    data = fetchResponse("#{@routes.fetch("amiibo")}/?#{filter.to_query()}")
+    data = fetchResponse("#{@routes[:amiibo]}/?#{filter.to_query()}")
     data
   end
 
   def get_amiibo(id)
-    data = fetchResponse("#{@routes.fetch("amiibo")}/?id=#{id}")
+    data = fetchResponse("#{@routes[:amiibo]}/?id=#{id}")
     data
   end
 
   def get_all_types
-    data = fetchResponse("#{@routes.fetch("type")}")
+    data = fetchResponse("#{@routes[:type]}")
     data
   end
 
   def get_types_search(filter)
-    data = fetchResponse("#{@routes.fetch("type")}/?#{filter.to_query()}")
+    data = fetchResponse("#{@routes[:type]}/?#{filter.to_query()}")
     data
   end
 
   def get_type(id)
-    data = fetchResponse("#{@routes.fetch("type")}/?key=#{id}")
+    data = fetchResponse("#{@routes[:type]}/?key=#{id}")
     data
   end
 
   def get_all_series
-    data = fetchResponse("#{@routes.fetch("series")}")
+    data = fetchResponse("#{@routes[:series]}")
     data
   end
 
   def get_series_search(filter)
-    data = fetchResponse("#{@routes.fetch("series")}/?#{filter.to_query()}")
+    data = fetchResponse("#{@routes[:series]}/?#{filter.to_query()}")
     data
   end
 
   def get_series(id)
-    data = fetchResponse("#{@routes.fetch("series")}/?key=#{id}")
+    data = fetchResponse("#{@routes[:series]}/?key=#{id}")
     data
   end
 

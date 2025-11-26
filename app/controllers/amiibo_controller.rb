@@ -5,6 +5,7 @@ class AmiiboController < ApplicationController
 
   def index
     @data = @amiibo_api_client.get_all_amiibos()
+    render layout: "application"
   end
 
   def search
@@ -31,11 +32,13 @@ class AmiiboController < ApplicationController
     end
 
     @data = @amiibo_api_client.get_amiibos_search(filter)
+    render layout: "application"
   end
 
   def show
     id = params.expect(:id)
 
     @data = @amiibo_api_client.new.get_amiibo(id)
+    render layout: "application"
   end
 end

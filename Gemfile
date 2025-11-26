@@ -70,3 +70,5 @@ gem "tailwindcss-rails", "~> 4.4"
 gem "rest-client", "~> 2.1"
 
 gem "erb-formatter", "~> 0.7.3"
+
+gem "view_component", "~> 4.1"

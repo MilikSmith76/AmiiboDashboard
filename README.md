@@ -22,3 +22,13 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+
+## ERB Format
+
+To see format violations
+
+`erb-format app/views/**/*.html.erb`
+
+To format the ERB files run
+
+`erb-format app/views/**/*.html.erb --write`

@@ -68,3 +68,5 @@ end
 gem "tailwindcss-rails", "~> 4.4"
 
 gem "rest-client", "~> 2.1"
+
+gem "erb-formatter", "~> 0.7.3"

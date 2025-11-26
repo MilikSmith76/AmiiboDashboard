@@ -3,20 +3,25 @@
   <p>Find me in app/views/amiibo/index.html.erb</p>
   <% @data.each do |amiibo| %>
     <div>
-      Name: <%= amiibo[:name] %>
+      Name:
+      <%= amiibo[:name] %>
     </div>
     <div>
-      Character: <%= amiibo[:character] %>
+      Character:
+      <%= amiibo[:character] %>
     </div>
     <div>
-      Series: <%= amiibo[:gameSeries] %>
+      Series:
+      <%= amiibo[:gameSeries] %>
     </div>
     <div>
-      Release: <%= amiibo[:release] %>
+      Release:
+      <%= amiibo[:release] %>
     </div>
     <div>
-      Type: <%= amiibo[:type] %>
+      Type:
+      <%= amiibo[:type] %>
     </div>
-    <img src="<%= amiibo[:image] %>" >
+    <img src="<%= amiibo[:image] %>">
   <% end %>
 </div>

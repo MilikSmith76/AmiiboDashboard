@@ -54,12 +54,12 @@ class AmiiboApi
   private
 
   def fetchResponse(path)
-    end_point = "#{@base_url}/#{path}"
+    end_point = "#{@base_url}#{path}"
 
     response = Rails.cache.fetch(path, expires_in: 1.hours) do
       RestClient.get(end_point)
     end
 
-    response.body[:amiibo]
+    JSON.parse(response.body)["amiibo"]
   end
 end

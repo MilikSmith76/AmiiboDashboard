@@ -4,24 +4,24 @@
   <% @data.each do |amiibo| %>
     <div>
       Name:
-      <%= amiibo[:name] %>
+      <%= amiibo["name"] %>
     </div>
     <div>
       Character:
-      <%= amiibo[:character] %>
+      <%= amiibo["character"] %>
     </div>
     <div>
       Series:
-      <%= amiibo[:gameSeries] %>
+      <%= amiibo["gameSeries"] %>
     </div>
     <div>
       Release:
-      <%= amiibo[:release] %>
+      <%= amiibo["release"] %>
     </div>
     <div>
       Type:
-      <%= amiibo[:type] %>
+      <%= amiibo["type"] %>
     </div>
-    <img src="<%= amiibo[:image] %>">
+    <img src="<%= amiibo["image"] %>">
   <% end %>
 </div>

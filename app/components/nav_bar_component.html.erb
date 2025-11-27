@@ -1,0 +1,16 @@
+<nav class='w-full bg-gray-800'>
+    <div class='h-16 items-center justify-between pt-3'>
+        <div class='ml-10 items-baseline space-x-4'>
+            <span class="text-gray-300 text-2xl">Amiibo Dashboard</span>
+            <% @links.each do |link| %>
+                <a
+                    class='text-md rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white'
+                    href=<%= link[:href] %>
+                    key=<%= link[:name] %>
+                >
+                    <%= link[:name] %>
+                </a>
+            <% end %>
+        </div>
+    </div>
+</nav>

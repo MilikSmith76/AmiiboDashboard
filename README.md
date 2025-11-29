@@ -23,12 +23,20 @@ Things you may want to cover:
 
 * ...
 
+## Generate View Component
+
+`./bin/rails generate view_component:component ${Component Name} ${Component props ...}`
+
 ## ERB Format
 
 To see format violations
 
-`erb-format app/views/**/*.html.erb`
+`erb-format app/**/*.html.erb`
 
 To format the ERB files run
 
-`erb-format app/views/**/*.html.erb --write`
+`erb-format app/**/*.html.erb --write`
+
+## Ruby Format
+
+`./bin/rubocop`

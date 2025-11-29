@@ -7,15 +7,15 @@
     <%= form_with url: "/amiibo/search/", method: :get do |form| %>
       <div class="mt-5">
         <%= form.label :name, "Name", class: "text-lg font-bold" %>
-        <%= form.search_field :name, class: 'border-2 rounded-md p-2 w-full' %>
+        <%= form.search_field :name, class: "border-2 rounded-md p-2 w-full" %>
       </div>
       <div class="mt-5">
         <%= form.label :type, "Type", class: "text-lg font-bold" %>
-        <%= form.search_field :type, class: 'border-2 rounded-md p-2 w-full' %>
+        <%= form.search_field :type, class: "border-2 rounded-md p-2 w-full" %>
       </div>
       <div class="mt-5">
         <%= form.label :series, "Series", class: "text-lg font-bold" %>
-        <%= form.search_field :series, class: 'border-2 rounded-md p-2 w-full' %>
+        <%= form.search_field :series, class: "border-2 rounded-md p-2 w-full" %>
       </div>
       <%= form.submit "Search", class: "bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-5" %>
     <% end %>

@@ -1,4 +1,7 @@
 Rails.application.routes.draw do
+  get "type/index"
+  get "type/search"
+  get "type/show"
   get "amiibo", to: "amiibo#index"
   get "amiibo/index"
   get "amiibo/search"

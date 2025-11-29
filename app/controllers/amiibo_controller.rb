@@ -11,34 +11,19 @@ class AmiiboController < ApplicationController
   def search
     filter = {}
 
-    type = params[:type]
-    if type
-      filter[:type] = type
-    end
-
     name = params[:name]
     if name
       filter[:name] = name
     end
 
-    series = params[:series]
-    if series
-      filter[:series] = series
-    end
-
-    character = params[:character]
-    if character
-      filter[:character] = character
-    end
-
-    @data = @amiibo_api_client.get_amiibos_search(filter)
+    @data = @amiibo_api_client.get_types_search(filter)
     render layout: "application"
   end
 
   def show
     id = params.expect(:id)
 
-    @data = @amiibo_api_client.get_amiibo(id)
+    @data = @amiibo_api_client.get_type(id)
     render layout: "application"
   end
 end

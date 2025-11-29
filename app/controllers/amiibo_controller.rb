@@ -21,12 +21,12 @@ class AmiiboController < ApplicationController
       filter[:name] = name
     end
 
-    series = param[:series]
+    series = params[:series]
     if series
       filter[:series] = series
     end
 
-    character = param[:character]
+    character = params[:character]
     if character
       filter[:character] = character
     end

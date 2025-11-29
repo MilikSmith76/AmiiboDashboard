@@ -38,7 +38,7 @@ class AmiiboController < ApplicationController
   def show
     id = params.expect(:id)
 
-    @data = @amiibo_api_client.new.get_amiibo(id)
+    @data = @amiibo_api_client.get_amiibo(id)
     render layout: "application"
   end
 end

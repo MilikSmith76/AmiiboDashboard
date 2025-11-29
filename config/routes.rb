@@ -1,5 +1,6 @@
 Rails.application.routes.draw do
   get "type/index"
+  get "type", to: "type#index"
   get "type/search"
   get "type/show"
   get "amiibo", to: "amiibo#index"
@@ -17,5 +18,5 @@ Rails.application.routes.draw do
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
   # Defines the root path route ("/")
-  # root "posts#index"
+  root "amiibo#index"
 end

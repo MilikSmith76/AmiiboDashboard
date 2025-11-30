@@ -1,4 +1,20 @@
-<div>
-  <h1 class="font-bold text-4xl">Series#search</h1>
-  <p>Find me in app/views/series/search.html.erb</p>
+<div class="container ml-auto mr-auto">
+  <div class="rounded-md border-2 p-5 bg-white">
+    <h1 class="font-bold text-4xl">Series Search</h1>
+  </div>
+  <div class="rounded-md border-2 p-5 bg-white mt-10">
+    <h1 class="font-bold text-xl">Search</h1>
+    <%= form_with url: "/series/search/", method: :get do |form| %>
+      <div class="mt-5">
+        <%= form.label :name, "Name", class: "text-lg font-bold" %>
+        <%= form.search_field :name, class: "border-2 rounded-md p-2 w-full" %>
+      </div>
+      <%= form.submit "Search", class: "bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-5" %>
+    <% end %>
+  </div>
+  <div class="grid gap-5 mt-10 grid-cols-3 ml-auto" >
+    <% @data.each do |type| %>
+      <%= render(SeriesCardComponent.new(type: type)) %>
+    <% end %>
+  </div>
 </div>

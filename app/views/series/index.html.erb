@@ -1,4 +1,10 @@
-<div>
-  <h1 class="font-bold text-4xl">Series#index</h1>
-  <p>Find me in app/views/series/index.html.erb</p>
+<div class="container ml-auto mr-auto">
+  <div class="rounded-md border-2 p-5 bg-white">
+    <h1 class="font-bold text-4xl">Series List</h1>
+  </div>
+  <div class="grid gap-5 mt-10 grid-cols-3 ml-auto">
+    <% @data.each do |series| %>
+      <%= render(TypeCardComponent.new(type: series)) %>
+    <% end %>
+  </div>
 </div>

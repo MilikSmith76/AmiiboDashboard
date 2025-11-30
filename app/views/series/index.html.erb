@@ -4,7 +4,7 @@
   </div>
   <div class="grid gap-5 mt-10 grid-cols-3 ml-auto">
     <% @data.each do |series| %>
-      <%= render(TypeCardComponent.new(type: series)) %>
+      <%= render(SeriesCardComponent.new(series: series)) %>
     <% end %>
   </div>
 </div>

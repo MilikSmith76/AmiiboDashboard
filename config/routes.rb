@@ -1,4 +1,8 @@
 Rails.application.routes.draw do
+  get "series/index"
+  get "series", to: "series#index"
+  get "series/search"
+  get "series/show"
   get "type/index"
   get "type", to: "type#index"
   get "type/search"

@@ -71,6 +71,6 @@ gem "rest-client", "~> 2.1"
 
 gem "erb-formatter", "~> 0.7.3"
 
-gem "view_component", "~> 4.1"
+gem "view_component", "~> 4.2"
 
 gem "rails_icons", "~> 1.5"
